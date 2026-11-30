@@ -29,7 +29,7 @@
 
 ### Tech stack
 
-<img align="right" width="300" src="https://user-images.githubusercontent.com/74038190/212748842-9fcbad5b-6173-4175-8a61-521f3dbb7514.gif" alt="Developer at work">
+<img align="right" width="300" src="https://user-images.githubusercontent.com/74038190/213866269-5d00981c-7c98-46d7-8a8e-16f462f15227.gif" alt="Developer at work">
 
 <table>
   <tr>
