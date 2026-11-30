@@ -24,8 +24,7 @@
 
 - 💼 **Software Engineer at EquiRisk**, an early-stage insurtech. I own the backend and our AWS deployment, and the pipeline that ingests property data and documents.
 - 🔬 **Applied research with Amazon** (MSc dissertation) on how CV-screening text classifiers hold up against LLM-rewritten resumes. Designed a defence that cut attack success 2.5–7.8× with no loss in clean accuracy.
-- ⚙️ **Previously at UST Global**, building Spring Boot microservices in Java that served 100k+ daily users in production.
-- 📫 Open to software, data and ML engineering roles in the UK.
+- 📫 Reach out to collaborate on AI/ML and Data Science projects.
 
 
 ### Tech stack
