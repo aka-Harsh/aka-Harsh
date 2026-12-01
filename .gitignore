@@ -1,10 +1,11 @@
 node_modules/
 dist/
 
-# Source material kept on this computer only (not published)
-info.txt
-Achievements/
-about-sec-pic.jpeg
+# Source material kept on this computer only (not published).
+# Leading slashes: only these root-level paths, never public/images/achievements/
+/info.txt
+/Achievements/
+/about-sec-pic.jpeg
 /*.pdf
-harsh-portfolio-prototype.html
-Claude.md
+/harsh-portfolio-prototype.html
+/Claude.md
