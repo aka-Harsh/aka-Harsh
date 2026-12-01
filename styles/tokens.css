@@ -1,0 +1,26 @@
+/* ---------- Design tokens ---------- */
+:root{
+  --bg:#E3DAD5; --surface:#F4EFEC; --ink:#1B1918; --muted:#5F5853; --line:#CDC2BC;
+  --cable:#F7F3F0; --signal:#FF7A14; --ember:#FFB341; 
+  --term-bg:#1B1918; --term-ink:#EDE6E1; --term-muted:#A69D97;
+  --accent-text:#B84F00;
+  --font-sans:"Hanken Grotesk", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-mono:"JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  --ease:cubic-bezier(.2,.7,.1,1); --t-fast:200ms; --t-mid:600ms; --t-slow:1200ms;
+  --rail:clamp(200px, 20vw, 320px);
+  --pad:clamp(24px, 5vw, 88px);
+  color-scheme:light;
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#171514; --surface:#211E1C; --ink:#EDE6E1; --muted:#A69D97; --line:#34302D;
+    --cable:#E9E2DD; --term-bg:#0E0D0C; --accent-text:#FF8A2A; color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#171514; --surface:#211E1C; --ink:#EDE6E1; --muted:#A69D97; --line:#34302D;
+  --cable:#E9E2DD; --term-bg:#0E0D0C; --accent-text:#FF8A2A; color-scheme:dark;
+}

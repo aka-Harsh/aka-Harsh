@@ -1,0 +1,74 @@
+/* ---------- Contact terminal ---------- */
+.term{max-width:820px; background:var(--term-bg); color:var(--term-ink); border-radius:14px; font-family:var(--font-mono); font-size:14px; line-height:1.7; overflow:hidden; box-shadow:0 30px 60px -30px rgba(27,25,24,.45)}
+.term-bar{display:flex; justify-content:space-between; padding:12px 18px; border-bottom:1px solid rgba(237,230,225,.12); color:var(--term-muted); font-size:12px}
+.term-body{padding:18px 20px 22px; min-height:330px; max-height:460px; overflow-y:auto}
+.term-body p{margin:0; white-space:pre-wrap; word-break:break-word}
+.term-body .mut{color:var(--term-muted)}
+.term-body .sig{color:var(--ember)}
+.term-body a{color:var(--term-ink); text-decoration-color:rgba(237,230,225,.35)}
+.term-body a:hover{text-decoration-color:var(--ember)}
+.term-in{display:flex; gap:10px; align-items:center}
+.term-in[hidden]{display:none}
+.term-in label{color:var(--ember)}
+.term-in input{all:unset; flex:1; min-width:0; caret-color:var(--ember); color:var(--term-ink)}
+.term-in input:focus-visible{outline:none}
+.term-in .cur{width:9px; height:17px; background:var(--ember); animation:blink 1s steps(1) infinite}
+.term-in input:focus + .cur{display:none}
+.contact-grid{display:grid; grid-template-columns:minmax(0, 1.55fr) minmax(250px, 1fr); gap:28px 40px; max-width:1160px; align-items:start}
+.contact-grid .term{max-width:none}
+@media (min-width: 1001px){
+  .contact-grid{align-items:stretch}
+  .contact-grid .term{display:flex; flex-direction:column; margin-top:calc(27px + 12px)}
+  .contact-grid .term-body{flex:1; max-height:none; min-height:0}
+}
+@media (max-width: 1000px){ .contact-grid{grid-template-columns:1fr} .quick{order:-1} }
+.quick h3{font-size:18px; font-weight:400; margin:0 0 12px; color:var(--muted)}
+.quick ul{list-style:none; margin:0; padding:0; display:grid; gap:10px}
+.quick a:hover .t, .quick a:focus-visible .t{color:var(--accent-text)}
+.quick a:hover{border-color:var(--signal)}
+.quick .qcard{display:grid; grid-template-columns:44px 1fr; gap:2px 14px; align-items:center; padding:12px 14px; border:1px solid var(--line); border-radius:12px; background:color-mix(in srgb, var(--bg) 80%, transparent); transition:border-color var(--t-fast) var(--ease)}
+.quick .qcard:hover, .quick .qcard:focus-within{border-color:var(--signal)}
+.quick .qcard:hover .t, .quick .qcard:focus-within .t{color:var(--accent-text)}
+.quick .qcard .d{display:flex; flex-wrap:wrap; gap:2px 16px}
+.quick .qcard .d a{all:unset; cursor:pointer; color:var(--muted); border-radius:4px}
+.quick .qcard .d a:hover, .quick .qcard .d a:focus-visible{color:var(--accent-text)}
+.quick .qcard .d a:focus-visible{outline:2px solid var(--ink); outline-offset:2px}
+.quick a{display:grid; grid-template-columns:44px 1fr; gap:2px 14px; align-items:center; padding:12px 14px; border:1px solid var(--line); border-radius:12px; background:color-mix(in srgb, var(--bg) 80%, transparent); text-decoration:none; transition:border-color var(--t-fast) var(--ease)}
+.quick a:hover{border-color:var(--ink)}
+.quick .ic{grid-row:1 / span 2; width:44px; height:44px; border-radius:50%; display:grid; place-items:center; background:var(--ink); color:var(--bg)}
+.quick .ic svg{width:20px; height:20px; fill:none; stroke:currentColor; stroke-width:1.8; stroke-linecap:round; stroke-linejoin:round}
+.quick .t{font-size:17px}
+.quick .d{font-size:14px; color:var(--muted); overflow-wrap:anywhere}
+.term-body .err{color:#FF9B8A}
+.foot{padding:2vh 0 5vh; color:var(--muted); font-size:14px}
+#contact.section{padding-bottom:4vh}
+.ach-block:last-child{margin-bottom:0}
+
+/* ---------- Contact: live status panel in the left column ---------- */
+.contact-grid{position:relative}
+.status{position:absolute; top:39px; left:calc(-1 * (var(--pad) + var(--rail)) + 24px); width:calc(var(--rail) - 48px); border-radius:14px; padding:16px 16px 18px; font-family:var(--font-mono); font-size:12px; line-height:1.5; color:#EDE6E1; z-index:2;
+  background:radial-gradient(rgba(237,230,225,.06) 1px, transparent 1.2px) 0 0 / 14px 14px, var(--term-bg); box-shadow:0 20px 50px -30px rgba(0,0,0,.6), inset 0 0 0 1px rgba(237,230,225,.08)}
+.st-h{display:flex; align-items:center; gap:8px; margin:0 0 12px; padding-bottom:10px; border-bottom:1px solid rgba(237,230,225,.1); color:#A69D97}
+.st-h span{flex:1}
+.st-h .live{width:7px; height:7px; border-radius:50%; background:#FF7A14; box-shadow:0 0 8px #FF7A14; animation:livePulse 1.6s ease-in-out infinite}
+@keyframes livePulse{50%{opacity:.35}}
+.status dl{margin:0; display:grid; gap:2px}
+.status dt{color:#A69D97; font-size:11px; margin-top:8px}
+.status dt:first-child{margin-top:0}
+.status dd{margin:0; color:#EDE6E1; font-size:13px; overflow-wrap:anywhere}
+.status .ok{font-weight:400; color:#FFB341}
+.status .ok::before{content:""; display:inline-block; width:7px; height:7px; border-radius:50%; background:#FFB341; margin-right:7px; vertical-align:1px; box-shadow:0 0 8px #FF7A14}
+.status .ph{color:#A69D97; border-bottom-color:#A69D97; font-family:var(--font-sans)}
+#stClock{font-variant-numeric:tabular-nums}
+@media (max-width: 1000px){ .status{position:static; width:auto; order:3} }
+@media (prefers-reduced-motion: reduce){ .st-h .live{animation:none} }
+
+/* ---------- Contact: 3D hand in the left column ---------- */
+.contact-grid{position:relative}
+.hand-box{position:absolute; top:39px; bottom:0; left:calc(-1 * (var(--pad) + var(--rail)) + 12px); width:calc(var(--rail) - 24px); pointer-events:none}
+
+#handGl{position:relative; width:100%; height:calc(100% - 28px); display:block}
+.hand-cap{position:absolute; left:0; right:0; bottom:0; margin:0; text-align:center; font-family:var(--font-mono); font-size:13px; color:var(--muted); opacity:0; transform:translateY(4px); transition:opacity 300ms var(--ease), transform 300ms var(--ease)}
+.hand-cap.on{opacity:1; transform:none}
+.hand-cap::before{content:""; display:inline-block; width:6px; height:6px; border-radius:50%; background:var(--signal); box-shadow:0 0 8px var(--ember); margin-right:8px; vertical-align:2px}
+@media (max-width: 1000px){ .hand-box{display:none} }

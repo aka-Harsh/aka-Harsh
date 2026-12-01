@@ -1,0 +1,41 @@
+/* ---------- About ---------- */
+.about-top{min-height:100vh; min-height:100svh; display:flex; flex-direction:column; justify-content:center; padding-top:70px}
+#about.section{padding-top:0}
+@media (max-width: 879px){ .about-top{justify-content:flex-end; padding-top:50vh; min-height:auto} }
+.boot{font-family:var(--font-mono); font-size:13px; color:var(--muted); margin:0 0 22px; height:1.5em; transition:opacity var(--t-mid) var(--ease)}
+.boot.gone{opacity:0}
+.name{font-size:clamp(60px, 9.5vw, 170px); font-weight:300; letter-spacing:-.045em; line-height:.88; margin:0 0 30px}
+.tok{transition:opacity 120ms linear}
+html.intro .tok:not(.on){opacity:0}
+.caret{display:inline-block; width:.08em; height:.78em; margin-left:.06em; background:var(--signal); animation:blink 900ms steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.reveal{transition:opacity var(--t-mid) var(--ease), transform var(--t-mid) var(--ease)}
+html.intro .reveal:not(.on){opacity:0; transform:translateY(10px)}
+.lede{font-size:clamp(20px, 1.7vw, 26px); line-height:1.45; max-width:30ch; margin:0 0 22px; letter-spacing:-.01em}
+.about-grid{display:grid; grid-template-columns:minmax(0, 1.1fr) minmax(0, .9fr); gap:28px 64px; align-items:start; max-width:1160px}
+.about-copy p{margin:0 0 16px; color:var(--muted); max-width:56ch}
+.me{display:grid; grid-template-columns:150px minmax(0, 1fr); gap:22px; align-items:start}
+.me-photo{margin:0; aspect-ratio:4 / 5; border-radius:12px; overflow:hidden; display:grid; place-items:center; border:1px dashed var(--line); background:repeating-linear-gradient(135deg, color-mix(in srgb, var(--ink) 5%, var(--bg)) 0 10px, var(--bg) 10px 20px); color:var(--muted); font-size:13px}
+.me-photo img{width:100%; height:100%; object-fit:cover}
+@media (max-width: 520px){ .me{grid-template-columns:110px minmax(0, 1fr); gap:16px} }
+.facts{display:grid; grid-template-columns:auto 1fr; gap:8px 22px; margin:0; font-size:16px; border-top:1px solid var(--line); padding-top:18px}
+.facts dt{color:var(--muted)}
+.facts dd{margin:0}
+.hero-links{display:flex; flex-wrap:wrap; gap:8px 28px; margin-top:26px}
+.hero-links a{text-decoration:none; transition:color var(--t-fast) var(--ease)}
+.hero-links a:hover, .hero-links a:focus-visible{color:var(--accent-text)}
+@media (max-width: 1000px){ .about-grid{grid-template-columns:1fr} }
+
+.metrics{list-style:none; margin:48px 0 0; padding:22px 0 0; border-top:1px solid var(--line); display:grid; grid-template-columns:repeat(4, minmax(0, 1fr)); gap:18px 28px; max-width:1160px}
+.metrics li{display:grid; position:relative; min-height:86px}
+.metrics .stat{grid-area:1 / 1; display:flex; flex-direction:column; gap:4px; transition:opacity 500ms var(--ease), transform 500ms var(--ease)}
+.metrics .stat[aria-hidden="true"]{opacity:0; transform:translateY(10px); pointer-events:none}
+.metrics .dots{position:absolute; left:0; bottom:-14px; display:flex; gap:5px}
+.metrics .dots i{width:5px; height:5px; border-radius:50%; background:var(--line); transition:background 300ms}
+.metrics .dots i.on{background:var(--signal)}
+.metrics b{color:var(--accent-text); font-weight:300; white-space:nowrap; font-size:clamp(28px, 2.8vw, 42px); letter-spacing:-.03em; line-height:1; font-variant-numeric:tabular-nums}
+.metrics span{font-size:14px; color:var(--muted); max-width:24ch}
+@media (max-width: 1000px){ .metrics{grid-template-columns:repeat(2, minmax(0, 1fr))} }
+
+/* Phones: the longest highlight ("114.85 → 26.94") wraps instead of widening the page */
+@media (max-width: 520px){ .metrics b{white-space:normal} }

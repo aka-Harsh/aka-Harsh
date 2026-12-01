@@ -1,0 +1,38 @@
+[
+  {
+    "co": "Athavita", "year": "2023", "when": "October 2023 – April 2024",
+    "title": "Software Engineering Intern", "org": "Athavita Software, Bangalore, India",
+    "metric": ["25%", "less manual effort"],
+    "problem": "Data from 100+ dynamic webpages was gathered manually.",
+    "built": "An automated extraction system with end-to-end storage and analysis pipelines that copes with network failures and mixed content.",
+    "result": "Manual effort down by 25%.",
+    "stack": ["Web data extraction", "ETL pipelines", "LLMs", "NLP"]
+  },
+  {
+    "co": "UST Global", "year": "2024", "when": "December 2024 – July 2025",
+    "title": "Software Development Engineer", "org": "UST Global, Kochi, India",
+    "metric": ["10K+", "daily users on services I built"],
+    "problem": "Production backends had to stay fast and fault-tolerant for 10K+ daily users.",
+    "built": "Concurrent Java and Spring Boot services, with automated tests at 85% coverage.",
+    "result": "Resolved the performance and security issues flagged by SonarQube and Veracode, working in Agile sprints.",
+    "stack": ["Java", "Spring Boot", "REST and microservices", "CI/CD and testing", "SonarQube", "Veracode"]
+  },
+  {
+    "co": "Amazon UK", "year": "2026", "when": "March – August 2026",
+    "title": "Applied Research Student", "org": "Amazon, Edinburgh development office",
+    "metric": ["2.5–7.8×", "lower attack success, no loss in accuracy"],
+    "problem": "Production-style transformer text classifiers failed under adversarial input.",
+    "built": "Reproducible Python pipelines: a leakage-controlled evaluation corpus and a 4,000-sample test set from four LLMs, with automated quality gating and LLM labelling.",
+    "result": "A fix that held across four model backbones, reviewed by Amazon applied scientists.",
+    "stack": ["Python", "PyTorch", "Hugging Face", "LLM evaluation", "Adversarial robustness", "Mechanistic interpretability"]
+  },
+  {
+    "co": "EquiRisk", "year": "2026", "when": "October 2026 – present",
+    "title": "Software Engineer", "org": "EquiRisk, an insurtech start-up in Edinburgh",
+    "metric": ["40%", "faster retrieval pipeline"],
+    "problem": "An early-stage housing-insurance platform needed to move from local infrastructure to the cloud.",
+    "built": "The core PostgreSQL database, backend data-processing services and frontend features; migrated the containerised ingestion layer to AWS.",
+    "result": "Shipped 2 new features and upgraded 3, scored 80%+ on an internal security audit, and helped pitch to investors.",
+    "stack": ["PostgreSQL", "ETL pipelines", "AWS", "Docker", "CI/CD and testing", "Security", "UI/UX design"]
+  }
+]

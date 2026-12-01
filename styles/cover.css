@@ -1,0 +1,18 @@
+/* ---------- Cover and skip link ---------- */
+.skip{position:fixed; left:12px; top:-60px; z-index:120; padding:10px 14px; border-radius:8px; background:var(--ink); color:var(--bg); text-decoration:none; transition:top 200ms}
+.skip:focus{top:12px}
+html.covered{overflow:hidden}
+.cover{position:fixed; inset:0; z-index:100; display:grid; place-items:center; padding:28px; color:#EDE6E1; background:rgba(14,13,12,.38); -webkit-backdrop-filter:blur(16px) saturate(1.15); backdrop-filter:blur(16px) saturate(1.15); transition:transform 950ms cubic-bezier(.7,0,.2,1), visibility 0s 950ms}
+.cover.gone{transform:translateY(-100%); visibility:hidden}
+@media (prefers-reduced-motion: reduce){ .cover{transition:opacity 300ms, visibility 0s 300ms !important} .cover.gone{transform:none; opacity:0} }
+.cover-in{max-width:520px; text-align:center; display:flex; flex-direction:column; align-items:center}
+.cover-ic{width:64px; height:44px; fill:none; stroke:#FFB341; stroke-width:1.6; stroke-linecap:round; margin-bottom:18px; filter:drop-shadow(0 0 10px rgba(255,122,20,.5))}
+.cover-k{font-family:var(--font-mono); font-size:12px; color:#A69D97; margin:0 0 10px}
+.cover h2{font-size:clamp(40px, 7vw, 72px); font-weight:300; letter-spacing:-.04em; line-height:1; margin:0 0 16px}
+.cover-msg{color:#C9C0BA; font-size:17px; line-height:1.55; margin:0 0 30px}
+.cover-bar{width:min(320px, 70vw); height:2px; border-radius:2px; background:rgba(237,230,225,.14); overflow:hidden; margin-bottom:22px}
+.cover-bar span{display:block; height:100%; width:0; background:linear-gradient(90deg, #FFB341, #FF7A14); box-shadow:0 0 10px #FF7A14; animation:coverBar 6.5s linear forwards}
+@keyframes coverBar{to{width:100%}}
+.cover-skip{font:inherit; font-size:16px; color:#1B1918; background:#EDE6E1; border:1px solid #EDE6E1; border-radius:999px; padding:10px 26px; min-height:46px; cursor:pointer; box-shadow:0 0 0 0 rgba(255,122,20,.0); transition:background 200ms, color 200ms, box-shadow 300ms}
+.cover-skip:hover{background:#FF7A14; border-color:#FF7A14; color:#1B1918; box-shadow:0 0 0 6px rgba(255,122,20,.18), 0 0 30px rgba(255,122,20,.45)}
+.cover-skip:focus-visible{outline:2px solid #EDE6E1; outline-offset:2px}

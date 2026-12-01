@@ -1,0 +1,41 @@
+{
+  "_note": "Email, GitHub, LinkedIn and CV links come from profile.json, so they only need changing there.",
+  "links": {
+    "preprint": ["Read the preprint", "https://doi.org/10.5281/zenodo.13986004"],
+    "irjet": ["Read the paper", "https://www.irjet.net/archives/V11/i10/IRJET-V11I1052.pdf"],
+    "ffCode": ["FlowForge code", "https://github.com/aka-Harsh/ETL-Pipeline"],
+    "spCode": ["Engine code", "https://github.com/aka-Harsh/PDSS"],
+    "gpuCode": ["Kernel code", "https://github.com/Emaad2405/gpu-kernel-optimisation-glm-asr"],
+    "dtCode": ["Poly-Detox code", "https://github.com/Emaad2405/poly-detox-multilingual"]
+  },
+  "topics": ["about", "work", "projects", "education", "skills", "publications", "contact"],
+  "labels": {
+    "about": "Who is Harsh?", "work": "Work experience", "projects": "Projects", "education": "Education", "skills": "Skills", "publications": "Publications", "contact": "How do I contact him?",
+    "now": "What is he doing now?", "equirisk": "EquiRisk", "amazon": "Amazon UK research", "ust": "UST Global", "athavita": "Athavita internship",
+    "flowforge": "FlowForge", "sparse": "Sparse algebra engine", "gpu": "GPU kernels", "detox": "Poly-Detox", "topics": "Back to topics"
+  },
+  "jumps": {
+    "#education": "Show the education section", "#work": "Show the work diagrams", "#projects": "See all projects",
+    "#skills": "Show the skills network", "#achievements": "Show achievements", "#contact": "Open the contact terminal"
+  },
+  "answers": {
+    "start": {"say": ["Hi, I’m a guide to Harsh’s work. What would you like to know?"], "next": "topics"},
+    "about": {"say": ["Harsh is a software engineer with production backend experience in Java and Spring Boot, an MSc in Data Science from the University of Edinburgh with Distinction, and applied research at Amazon UK.", "He takes work end to end, from design and testing to deployment and production support."], "next": ["now", "work", "projects", "topics"]},
+    "now": {"say": ["Right now he’s a Software Engineer at EquiRisk, an insurtech start-up in Edinburgh, where he moved the platform to AWS."], "next": ["equirisk", "contact", "topics"]},
+    "work": {"say": ["Four roles so far: EquiRisk (2026 to now), applied research at Amazon UK (2026), UST Global (2024 to 2025) and an internship at Athavita (2023 to 2024). Which would you like to hear about?"], "next": ["equirisk", "amazon", "ust", "athavita", "#work", "topics"]},
+    "equirisk": {"say": ["At EquiRisk he works across the whole stack: the core PostgreSQL database, backend data-processing services and frontend features. He migrated the platform to AWS, made the retrieval pipeline 40% faster, shipped two new features and upgraded three more, and helps pitch to investors."], "next": ["amazon", "#work", "topics"]},
+    "amazon": {"say": ["At Amazon’s Edinburgh office he built evaluation pipelines in Python and found why transformer text classifiers failed under adversarial input. His fix cut attack success 2.5–7.8× with no loss in normal accuracy."], "next": ["ust", "#work", "topics"]},
+    "ust": {"say": ["At UST Global he built concurrent Java and Spring Boot services serving 10K+ daily users in production, with 85% automated test coverage."], "next": ["athavita", "#work", "topics"]},
+    "athavita": {"say": ["As an intern at Athavita he automated extraction from 100+ dynamic webpages into storage and analysis pipelines, cutting manual effort by 25%."], "next": ["equirisk", "#work", "topics"]},
+    "projects": {"say": ["Six highlights: FlowForge, a visual ETL builder; a distributed sparse algebra engine on Spark; a retail order platform; Poly-Detox for multilingual detoxification; GPU kernels for speech-to-text; and an ML data-extraction pipeline."], "next": ["flowforge", "sparse", "gpu", "detox", "#projects", "topics"]},
+    "flowforge": {"say": ["FlowForge is a drag-and-drop ETL builder. RabbitMQ dispatches tasks, Kafka carries the data, and Redis with WebSockets streams each node’s status back live. A local LLM can generate pipelines from plain English."], "links": ["ffCode"], "next": ["sparse", "gpu", "topics"]},
+    "sparse": {"say": ["A distributed engine on Apache Spark for sparse matrix and tensor operations. Its CSF tensor format gave a 31× single-operation speedup with a 94% cache hit rate, and merge-based intersection made SpMM 4.83× faster."], "links": ["spCode"], "next": ["gpu", "detox", "topics"]},
+    "gpu": {"say": ["Hand-written Triton kernels for GLM-ASR speech-to-text decoding cut latency from 1,493 ms to 350 ms on an NVIDIA H200, a 4.26× speedup."], "links": ["gpuCode"], "next": ["detox", "flowforge", "topics"]},
+    "detox": {"say": ["Poly-Detox fine-tunes mT5 with LoRA to rewrite toxic text as non-toxic in English, Spanish and Hindi, while training only a small fraction of the model’s parameters."], "links": ["dtCode"], "next": ["flowforge", "sparse", "topics"]},
+    "education": {"say": ["An MSc in Data Science from the University of Edinburgh with Distinction (2025 to 2026), and a B.Tech in Computer Science from Presidency University, Bangalore, with First-Class Honours (2020 to 2024)."], "next": ["#education", "work", "topics"]},
+    "skills": {"say": ["Java, Python, Scala, JavaScript and SQL; Spring Boot, microservices, Kafka, RabbitMQ and Spark; AWS, Docker and CI/CD; and PyTorch, Hugging Face, LLM evaluation, fine-tuning and RAG."], "next": ["#skills", "projects", "topics"]},
+    "publications": {"say": ["Four papers so far: two published, one preprint, and one submitted. He’s also placed at two hackathons: 1st at Vision at Presidency University and 3rd at HackTheBurgh."], "next": ["#achievements", "topics"]},
+    "contact": {"say": ["The quickest way is email. He’s also on GitHub and LinkedIn, and his CV is a click away."], "links": ["email", "gh", "li", "cv"], "next": ["#contact", "topics"]},
+    "topics": {"say": ["Sure. What else would you like to know?"], "next": "topics"}
+  }
+}

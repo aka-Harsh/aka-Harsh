@@ -1,0 +1,24 @@
+<svg class="mv" viewBox="0 0 340 130" role="img" aria-label="A sparse matrix is converted to CSR or CSF format, then SpMV, SpMM and MTTKRP run in parallel on Spark before results are combined.">
+  <path class="mv-flow" data-s="0" d="M62,63 L82,63"/>
+  <path class="mv-flow" data-s="1" d="M158,63 C170,63 168,24 180,24"/>
+  <path class="mv-flow" data-s="1" d="M158,63 L180,63"/>
+  <path class="mv-flow" data-s="1" d="M158,63 C170,63 168,102 180,102"/>
+  <path class="mv-flow" data-s="2" d="M252,24 C262,24 262,63 272,63"/>
+  <path class="mv-flow" data-s="2" d="M252,63 L272,63"/>
+  <path class="mv-flow" data-s="2" d="M252,102 C262,102 262,63 272,63"/>
+  <rect class="mv-box" x="4" y="34" width="58" height="58" rx="4"/>
+  <circle class="mv-solid" cx="14" cy="44" r="3"/><circle class="mv-solid" cx="38" cy="50" r="3"/><circle class="mv-solid" cx="26" cy="62" r="3"/><circle class="mv-solid" cx="50" cy="70" r="3"/><circle class="mv-solid" cx="14" cy="80" r="3"/><circle class="mv-solid" cx="42" cy="84" r="3"/>
+  <rect class="mv-solid" x="82" y="44" width="76" height="38" rx="5"/>
+  <rect class="mv-box" x="180" y="12" width="72" height="24" rx="4"/>
+  <rect class="mv-box" x="180" y="51" width="72" height="24" rx="4"/>
+  <rect class="mv-box" x="180" y="90" width="72" height="24" rx="4"/>
+  <rect class="mv-box" x="272" y="44" width="64" height="38" rx="5"/>
+  <text class="mv-txt ink" x="120" y="67" text-anchor="middle">CSR / CSF</text>
+  <text class="mv-txt" x="120" y="100" text-anchor="middle">format conversion</text>
+  <text class="mv-txt ink" x="216" y="28" text-anchor="middle">SpMV</text>
+  <text class="mv-txt ink" x="216" y="67" text-anchor="middle">SpMM</text>
+  <text class="mv-txt ink" x="216" y="106" text-anchor="middle">MTTKRP</text>
+  <text class="mv-txt" x="216" y="128" text-anchor="middle">Apache Spark</text>
+  <text class="mv-txt ink" x="304" y="67" text-anchor="middle">Result</text>
+  <text class="mv-txt" x="33" y="108" text-anchor="middle">Sparse input</text>
+</svg>

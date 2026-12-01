@@ -1,0 +1,34 @@
+[
+  {
+    "id": "msc",
+    "location": "edinburgh",
+    "when": "September 2025 – November 2026",
+    "title": "MSc Data Science",
+    "org": "The University of Edinburgh, Scotland",
+    "result": "Distinction",
+    "coursework": [
+      "Applied Cloud Programming",
+      "Machine Learning Systems",
+      "Accelerated Natural Language Processing",
+      "Applied Machine Learning",
+      "Machine Learning Practicals"
+    ],
+    "highlights": "Applied research with Amazon UK in Edinburgh, and GPU kernel optimisation for speech-to-text inference in Machine Learning Systems"
+  },
+  {
+    "id": "btech",
+    "location": "bangalore",
+    "when": "December 2020 – October 2024",
+    "title": "B.Tech, Computer Science",
+    "org": "Presidency University, Bangalore, India",
+    "result": "First-Class Honours",
+    "coursework": [
+      "Data Structures and Algorithms",
+      "Object-Oriented Programming",
+      "Operating Systems",
+      "Computer Networks",
+      "AI and Machine Learning"
+    ],
+    "highlights": "Published research on deepfake detection and credit card fraud detection"
+  }
+]

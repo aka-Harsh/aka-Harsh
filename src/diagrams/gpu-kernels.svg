@@ -1,0 +1,25 @@
+<svg class="mv" viewBox="0 0 340 130" role="img" aria-label="The baseline decode path runs fp32 linear layers, 392 RoPE calls, three-pass attention and a growing KV cache; the Triton path uses bf16 weights, fused RoPE, fused attention and an in-place KV buffer.">
+  <path class="mv-flow dash" data-s="0" d="M8,50 L92,50"/>
+  <path class="mv-flow dash" data-s="1" d="M92,50 L176,50"/>
+  <path class="mv-flow dash" data-s="2" d="M176,50 L260,50"/>
+  <path class="mv-flow dash" data-s="3" d="M260,50 L332,50"/>
+  <path class="mv-flow" data-s="0" d="M8,114 L332,114"/>
+  <rect class="mv-box" x="8" y="16" width="72" height="28" rx="4" stroke-dasharray="3 3"/>
+  <rect class="mv-box" x="92" y="16" width="72" height="28" rx="4" stroke-dasharray="3 3"/>
+  <rect class="mv-box" x="176" y="16" width="72" height="28" rx="4" stroke-dasharray="3 3"/>
+  <rect class="mv-box" x="260" y="16" width="72" height="28" rx="4" stroke-dasharray="3 3"/>
+  <rect class="mv-solid" x="8" y="80" width="72" height="28" rx="4"/>
+  <rect class="mv-solid" x="92" y="80" width="72" height="28" rx="4"/>
+  <rect class="mv-solid" x="176" y="80" width="72" height="28" rx="4"/>
+  <rect class="mv-solid" x="260" y="80" width="72" height="28" rx="4"/>
+  <text class="mv-txt" x="8" y="11">Baseline, 1,493 ms</text>
+  <text class="mv-txt ink" x="8" y="74">Triton, 350 ms</text>
+  <text class="mv-txt" x="44" y="34" text-anchor="middle" font-size="10.5">fp32 linear</text>
+  <text class="mv-txt" x="128" y="34" text-anchor="middle" font-size="10.5">392 RoPE calls</text>
+  <text class="mv-txt" x="212" y="34" text-anchor="middle" font-size="10.5">3-pass attention</text>
+  <text class="mv-txt" x="296" y="34" text-anchor="middle" font-size="10.5">torch.cat KV</text>
+  <text class="mv-txt ink" x="44" y="98" text-anchor="middle" font-size="10.5">bf16 weights</text>
+  <text class="mv-txt ink" x="128" y="98" text-anchor="middle" font-size="10.5">Fused RoPE</text>
+  <text class="mv-txt ink" x="212" y="98" text-anchor="middle" font-size="10.5">Fused attention</text>
+  <text class="mv-txt ink" x="296" y="98" text-anchor="middle" font-size="10.5">In-place KV</text>
+</svg>

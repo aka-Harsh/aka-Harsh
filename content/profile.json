@@ -1,0 +1,97 @@
+{
+  "links": {
+    "email": "harsh.me3hta@gmail.com",
+    "github": "https://github.com/aka-Harsh",
+    "linkedin": "https://www.linkedin.com/in/harsh-m3hta/",
+    "cv": "https://drive.google.com/uc?id=1830RqIG7q5bqv_hYuLEqSXhSFLGPpkcB&export=download"
+  },
+  "phones": [
+    {
+      "country": "India",
+      "code": "+91",
+      "number": "86183 00483"
+    },
+    {
+      "country": "UK",
+      "code": "+44",
+      "number": "7425 340708"
+    }
+  ],
+  "about": {
+    "lede": "Software engineer with production backend experience, an MSc in Data Science from the University of Edinburgh, and applied research at Amazon UK.",
+    "body": "I take end to end ownership, from design and testing through deployment and production support, and I use AI coding tools and agentic workflows to ship faster. Currently, I’m building the data platform at EquiRisk, an insurtech start-up in Edinburgh. I’m passionate about integrating AI solutions to solve complex, real-world problems at scale and would love to collaborate.",
+    "photo": "images/about/harsh.jpg",
+    "facts": [
+      [
+        "Now",
+        "Software Engineer, EquiRisk"
+      ],
+      [
+        "Research",
+        "Applied Research Student, Amazon UK, 2026"
+      ],
+      [
+        "Studied",
+        "MSc Data Science, University of Edinburgh. Distinction"
+      ],
+      [
+        "Based in",
+        "Edinburgh, UK"
+      ]
+    ]
+  },
+  "metrics": [
+    [
+      [
+        "10K+",
+        "users on the backend services I built at UST Global"
+      ],
+      [
+        "85%",
+        "test coverage across the services and code I built"
+      ]
+    ],
+    [
+      [
+        "2.5–7.8×",
+        "lower attack success from my classifier defence at Amazon"
+      ],
+      [
+        "4",
+        "transformer backbones hardened against adversarial input"
+      ],
+      [
+        "50+",
+        "tests from 10 types of diagnostic, run across every model"
+      ]
+    ],
+    [
+      [
+        "31×",
+        "single-operation speedup from my CSF tensor format"
+      ],
+      [
+        "94%",
+        "cache hit rate, against 67% for COO"
+      ],
+      [
+        "4.83×",
+        "SpMM speedup from merge-based intersection"
+      ]
+    ],
+    [
+      [
+        "4.26×",
+        "faster speech-to-text inference with custom Triton kernels"
+      ],
+      [
+        "10",
+        "Triton kernels written by hand"
+      ],
+      [
+        "114.85 → 26.94",
+        "ms per token, end to end"
+      ]
+    ]
+  ]
+}

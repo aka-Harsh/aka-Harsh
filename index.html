@@ -1,864 +1,206 @@
-<!DOCTYPE HTML>
-<html>
-	<head>
-	<meta charset="utf-8">
-	<meta http-equiv="X-UA-Compatible" content="IE=edge">
-	<title>Harsh Mehta</title>
-	<meta name="viewport" content="width=device-width, initial-scale=1">
-	<meta name="description" content="" />
-	<meta name="keywords" content="" />
-	<meta name="author" content="" />
-
-
-	<script type="text/javascript"
-        src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js">
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Harsh Mehta – Software engineer and data scientist</title>
+<meta name="description" content="Harsh Mehta: software engineer with production backend experience, an MSc in Data Science from the University of Edinburgh, and applied research at Amazon UK.">
+<meta property="og:title" content="Harsh Mehta – Software engineer and data scientist">
+<meta property="og:description" content="Backend systems, ML research and GPU optimisation, shown as an interactive neural portfolio.">
+<meta name="theme-color" content="#171514">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%231B1918'/%3E%3Ccircle cx='32' cy='32' r='11' fill='%23FF7A14'/%3E%3C/svg%3E">
+<script>
+  document.documentElement.classList.add('js');
+  if (!matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('intro');
 </script>
-	<script type="text/javascript">
-	(function(){
-		emailjs.init({
-			publicKey: "6_7-Xul0eYxIVWHBd",
-		});
-	})();
-	</script>
-	
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./styles/main.css">
+</head>
+<body>
+<a class="skip" href="#about">Skip to content</a>
+<div class="cover" id="cover" role="dialog" aria-modal="true" aria-labelledby="coverTitle">
+  <div class="cover-in">
+    <svg class="cover-ic" viewBox="0 0 48 32" aria-hidden="true"><rect x="7" y="3" width="34" height="22" rx="2"/><path d="M2 28h44"/></svg>
+    <p class="cover-k">harsh-mehta / portfolio</p>
+    <h2 id="coverTitle">Hi, I’m Harsh.</h2>
+    <p class="cover-msg">This site is built for a bigger screen. For the best experience, open it on a laptop or desktop. On a phone, switch your browser to desktop view.</p>
+    <button type="button" class="cover-skip" id="coverSkip">Enter site</button>
+  </div>
+</div>
+<canvas id="rain" aria-hidden="true"></canvas>
 
-  <!-- Facebook and Twitter integration -->
-	<meta property="og:title" content=""/>
-	<meta property="og:image" content=""/>
-	<meta property="og:url" content=""/>
-	<meta property="og:site_name" content=""/>
-	<meta property="og:description" content=""/>
-	<meta name="twitter:title" content="" />
-	<meta name="twitter:image" content="" />
-	<meta name="twitter:url" content="" />
-	<meta name="twitter:card" content="" />
+<canvas id="gl" aria-hidden="true"></canvas>
+<div id="nodes" aria-hidden="true"></div>
+<nav class="nav" id="nav" aria-label="Sections">
+  <a href="#about">About</a>
+  <a href="#education">Education</a>
+  <a href="#work">Work</a>
+  <a href="#skills">Skills</a>
+  <a href="#projects">Projects</a>
+  <a href="#achievements">Achievements</a>
+  <a href="#contact">Contact</a>
+</nav>
 
-	<!-- Place favicon.ico and apple-touch-icon.png in the root directory -->
-	<link rel="shortcut icon" href="favicon.ico">
+<main>
+  <!-- ================= About (content: content/profile.json) ================= -->
+  <section class="section" id="about" aria-labelledby="name">
+    <div class="wrap">
+      <div class="about-top">
+        <p class="boot" id="boot" aria-hidden="true"></p>
+        <h1 class="name" id="name" aria-label="Harsh Mehta">Harsh Mehta</h1>
+        <div class="about-grid">
+          <div class="about-copy reveal">
+            <p class="lede" id="aboutLede"></p>
+            <p id="aboutBody"></p>
+            <div class="hero-links" id="heroLinks"></div>
+          </div>
+          <div class="me reveal">
+          <figure class="me-photo" id="mePhoto" aria-label="Photo of Harsh Mehta"></figure>
+          <dl class="facts" id="facts"></dl>
+          </div>
+        </div>
+        <ul class="metrics reveal" id="metrics" aria-label="Highlights"></ul>
+      </div>
+    </div>
+  </section>
 
-	<link href="https://fonts.googleapis.com/css?family=Quicksand:300,400,500,700" rel="stylesheet">
-	<link href="https://fonts.googleapis.com/css?family=Playfair+Display:400,400i,700" rel="stylesheet">
-	
-	<!-- Animate.css -->
-	<link rel="stylesheet" href="css/animate.css">
-	<!-- Icomoon Icon Fonts-->
-	<link rel="stylesheet" href="css/icomoon.css">
-	<!-- Bootstrap  -->
-	<link rel="stylesheet" href="css/bootstrap.css">
-	<!-- Flexslider  -->
-	<link rel="stylesheet" href="css/flexslider.css">
-	<!-- Flaticons  -->
-	<link rel="stylesheet" href="fonts/flaticon/font/flaticon.css">
-	<!-- Owl Carousel -->
-	<link rel="stylesheet" href="css/owl.carousel.min.css">
-	<link rel="stylesheet" href="css/owl.theme.default.min.css">
-	<!-- Theme style  -->
-	<link rel="stylesheet" href="css/style.css">
+  <!-- ================= Education (content: content/education.json) ================= -->
+  <section class="section" id="education" aria-labelledby="edu-title">
+    <div class="wrap">
+      <h2 id="edu-title">Education</h2>
+      <p class="sub">Two degrees in two cities.</p>
+      <div class="edu-grid">
+        <div class="acc" id="acc"></div>
+        <div class="globe-box">
+          <canvas id="globe" aria-label="Globe showing the route from Bangalore to Edinburgh, about 8,240 km" role="img"></canvas>
+          <p class="globe-hint">Drag to rotate</p>
+        </div>
+      </div>
+    </div>
+  </section>
 
-	<!-- Modernizr JS -->
-	<script src="js/modernizr-2.6.2.min.js"></script>
-	<!-- FOR IE9 below -->
-	<!--[if lt IE 9]>
-	<script src="js/respond.min.js"></script>
-	<![endif]-->
+  <!-- ================= Work (content: content/roles.json) ================= -->
+  <section class="section work-sec" id="work" aria-labelledby="work-title">
+    <div class="wrap">
+      <h2 id="work-title">Work</h2>
+      <p class="sub">Each role is a cluster in the embedding space, scroll to travel the path between them.</p>
+    </div>
+    <div class="tl-scroller" id="tlScroller">
+      <div class="tl-pin">
+        <div class="wrap">
+          <div class="lstage" id="lstage">
+            <canvas id="layGl" aria-hidden="true"></canvas>
+            <div class="l-labels" id="lLabels" aria-hidden="true"></div>
+            <div class="l-cards" id="lCards"></div>
+            <ol class="l-index" id="lIndex" aria-hidden="true"></ol>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
 
-	</head>
-	<body>
-	<div id="colorlib-page">
-		
-		<a href="#" class="js-colorlib-nav-toggle colorlib-nav-toggle" data-target="#navbar" aria-expanded="false" aria-controls="navbar"><i></i></a>
-		<aside id="colorlib-aside" role="complementary" class="border js-fullheight">
-			<div class="text-center">
-				<div class="author-img" style="background-image: url(images/picofme.png);"></div>
-				<h1 style="text-align: center;" id="colorlib-logo">Harsh Mehta</h1>
-				<span style="text-align: center;" class="position">Data Scientist & SDE</span>
-			</div>
-			<nav id="colorlib-main-menu" role="navigation" class="navbar">
-				<div id="navbar" class="collapse">
-					<ul>
-						<li class="active"><a href="#home" data-nav-section="home">Home</a></li>
-						<li><a href="#about" data-nav-section="about">About Me</a></li>
-						<li><a href="#services" data-nav-section="services">Certifications</a></li>
-						<li><a href="#education" data-nav-section="education">Education</a></li>
-						<li><a href="#experience" data-nav-section="experience">Experience</a></li>
-						<li><a href="#work" data-nav-section="work">Projects</a></li>
-						<li><a href="#blog" data-nav-section="blog">Community Work</a></li>
-						<li><a href="#contact" data-nav-section="contact">Contacts</a></li>
-					</ul>
-				</div>
-			</nav>
-			<br><br>
+  <!-- ================= Skills (content: content/skills.json, content/certificates.json) ================= -->
+  <section class="section" id="skills" aria-labelledby="skills-title">
+    <div class="wrap">
+      <h2 id="skills-title">Skills and certificates</h2>
+      <p class="sub">A neural network of my core skills, select any node to trace its connections.</p>
+      <div class="skills-flow" id="skillsFlow">
+      <div class="xfer" id="xfer" aria-hidden="true"><span class="xfer-cap ct"></span><span class="xfer-flow"></span><span class="xfer-cap cb"></span></div>
+      <div class="nn3d-scroll">
+        <div class="nn3d" id="nn3d">
+          <canvas id="nnGl" aria-hidden="true"></canvas>
+          <div class="nn3d-layer" id="nnLayer"></div>
+          <div class="nn3d-caps" aria-hidden="true"><span>Areas</span><span>Skills</span><span>Applied in</span></div>
+        </div>
+      </div>
+      <div class="nn-panel" id="nnPanel" aria-live="polite"></div>
 
-			<div class="colorlib-footer">
-			<ul>
-					<li><a href="https://x.com/aka_harsh1" target="_blank"><img src="https://cdn.worldvectorlogo.com/logos/twitter-logo-2.svg" height="20"></a></li>
-					<li><a href="https://www.instagram.com/harsh.m3hta/" target="_blank"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Instagram_logo_2016.svg/2048px-Instagram_logo_2016.svg.png" height="20"></a></li>
-					<li><a href="https://www.linkedin.com/in/harsh-mehta-59272a291/" target="_blank"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/LinkedIn_icon.svg/1200px-LinkedIn_icon.svg.png" height="20"></a></li>
-					
-				</ul>
-			</div>
-			<br><br><br>
+      <h3 class="cert-h">Checkpoints</h3>
+      <div class="marquee" id="certMarquee">
+        <button class="mq-arrow prev" type="button" aria-label="Previous certificates"></button>
+        <div class="mq-label" aria-hidden="true">checkpoints <b>●</b></div>
+        <div class="mq-view"><div class="certs mq-track" id="certs"></div></div>
+        <div class="mq-bus" id="mqBus" aria-hidden="true"><span class="bl"></span><span class="br"></span></div>
+        <button class="mq-arrow next" type="button" aria-label="Next certificates"></button>
+      </div>
+      </div>
+    </div>
+  </section>
 
-		</aside>
+  <!-- ================= Projects (content: content/projects.json, diagrams in src/diagrams/) ================= -->
+  <section class="section" id="projects" aria-labelledby="proj-title">
+    <div class="wrap">
+      <h2 id="proj-title">Projects</h2>
+      <p class="sub">How the data moves in my projects, find more projects below.</p>
+      <div class="proj-grid" id="projGrid"></div>
+      <div class="more"><a class="btn ghost" href="https://github.com/aka-Harsh?tab=repositories" target="_blank" rel="noopener">More projects on GitHub</a></div>
+    </div>
+  </section>
 
-		<div id="colorlib-main">
+  <!-- ================= Achievements (content: content/achievements.json) ================= -->
+  <section class="section" id="achievements" aria-labelledby="ach-title">
+    <div class="wrap">
+      <h2 id="ach-title">Achievements</h2>
+      <p class="sub">Select a run to open its summary.</p>
+      <div class="dash" id="dash">
+        <div class="dash-top">
+          <span class="dash-proj">project: <b>harsh-mehta</b> / achievements</span>
+          <div class="dash-filters" role="group" aria-label="Filter runs">
+            <button type="button" class="df" data-f="all" aria-pressed="true">All runs <i></i></button>
+            <button type="button" class="df" data-f="hack" aria-pressed="false">Hackathons <i></i></button>
+            <button type="button" class="df" data-f="paper" aria-pressed="false">Research <i></i></button>
+          </div>
+        </div>
+        <div class="dash-body">
+          <div class="runs">
+            <div class="runs-head" aria-hidden="true"><span>Run</span><span>State</span><span>Result</span><span>Progress</span></div>
+            <ul class="runs-list" id="runsList"></ul>
+          </div>
+          <aside class="run-sum" id="runSum" aria-live="polite"></aside>
+        </div>
+      </div>
+    </div>
+  </section>
 
+  <!-- ================= Contact (content: content/profile.json) ================= -->
+  <section class="section" id="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <h2 id="contact-title">Initialize Connection</h2>
+      <p class="sub">Type a command in the terminal.</p>
+      <div class="contact-grid">
+        <div class="hand-box" id="handBox" aria-hidden="true"><canvas id="handGl"></canvas><p class="hand-cap" id="handCap"></p></div>
+        <div class="term" id="term">
+          <div class="term-bar"><span>harsh@portfolio: ~</span><span>zsh</span></div>
+          <div class="term-body" id="termBody">
+            <div id="termOut"></div>
+            <div class="term-in" id="termIn" hidden><label for="termInput">$</label><input id="termInput" type="text" autocomplete="off" spellcheck="false" aria-label="Terminal command: email, github, linkedin, phone or cv"><span class="cur" aria-hidden="true"></span></div>
+          </div>
+        </div>
+        <div class="quick">
+          <h3>Prefer a click?</h3>
+          <ul id="quickLinks"></ul>
+        </div>
+      </div>
+    </div>
+  </section>
 
-			<section id="home" class="colorlib-hero js-fullheight" data-section="home">
-				<style>
-					.hero-section {
-						position: relative;
-						height: 100vh;
-						background-image: url(images/Back2.jpeg);
-						background-size: cover;
-						background-position: center;
-						display: flex;
-						align-items: center;
-						justify-content: center;
-					}
-					.overlay {
-						position: absolute;
-						top: 0;
-						left: 0;
-						right: 0;
-						bottom: 0;
-						background: rgba(0,0,0,0.5);
-					}
-					.content {
-						position: relative;
-						z-index: 1;
-						text-align: center;
-						color: white;
-					}
-					.dynamic-text {
-						min-height: 150px; /* Adjust as needed */
-					}
-					.btn2 {
-						display: inline-block;
-						padding: 10px 20px;
-						background-color: transparent;
-						color: black;
-						text-decoration: none;
-						border: 2px solid black;
-						border-radius: 0;
-						margin-top: 20px;
-						transition: all 0.3s ease;
-						width: 200px; /* Adjust this value to your preference */
-					}
-					.btn2:hover {
-						background-color: rgba(69, 58, 58, 0.588);
-						color: white;
-					}
-					
-					
-					.fade-in {
-						animation: fadeIn 0.5s ease-in;
-					}
-					@keyframes fadeIn {
-						from { opacity: 0; }
-						to { opacity: 1; }
-					}
-				</style>
-			</head>
-			<body>
-				<section id="hero" class="hero-section">
-					<div class="overlay"></div>
-					<div class="content">
-						<div id="dynamicText" class="dynamic-text">
-							<h1>Hi! <br>I'm Harsh Mehta</h1>
-							<h2>Data Scientist</h2>
-						</div><br>
-						<a href="https://drive.google.com/uc?id=1_ybEJ1v9ys6qeJ8RNkaqdcsEGwpryMK3&export=download" class="btn2" download>Download CV <i class="icon-download4"></i></a>
-					</div>
-				</section>
-			
-				<script>
-					const texts = [
-						`<h1>Hi!<br>I'm Harsh Mehta</h1>
-						 <h2>Data Scientist</h2>`,
-						`<h1>Welcome<br>To My Webpage</h1>
-						 <h2>Software Developer</h2>`
-					];
-					let currentIndex = 0;
-			
-					function changeText() {
-						const dynamicText = document.getElementById('dynamicText');
-						currentIndex = (currentIndex + 1) % texts.length;
-						dynamicText.innerHTML = texts[currentIndex];
-						dynamicText.classList.remove('fade-in');
-						void dynamicText.offsetWidth; // Trigger reflow
-						dynamicText.classList.add('fade-in');
-					}
-			
-					setInterval(changeText, 3000); // Change text every 3 seconds
-				</script>
+  <footer class="foot"><div class="wrap"><p>© 2026 · Designed and made by Harsh Mehta with <span role="img" aria-label="love">❤️</span></p></div></footer>
+</main>
 
-			</section>
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Photo" hidden><button class="lb-x" id="lbX" type="button" aria-label="Close photo"></button><button class="lb-nav prev" id="lbPrev" type="button" aria-label="Previous image" hidden></button><button class="lb-nav next" id="lbNext" type="button" aria-label="Next image" hidden></button><figure><img id="lbImg" alt=""><figcaption id="lbCap"></figcaption><p class="lb-count" id="lbCount" aria-live="polite"></p></figure></div>
 
+<button class="bot-launch" id="botLaunch" type="button" aria-expanded="false" aria-controls="bot"><span class="dot" aria-hidden="true"></span>Ask about me</button>
+<section class="bot" id="bot" role="dialog" aria-label="Chat about Harsh" hidden>
+  <div class="bot-head"><span class="dot" aria-hidden="true"></span><h2>Harsh’s assistant<span>Pick a topic to explore</span></h2><button class="bot-x" id="botClose" type="button" aria-label="Close chat"></button></div>
+  <div class="bot-log" id="botLog" aria-live="polite"></div>
+  <div class="bot-opts" id="botOpts"></div>
+</section>
 
-			<section id="about" class="colorlib-about" data-section="about">
-				<div class="colorlib-narrow-content">
-					<div class="row">
-						<div class="col-md-12">
-							<div class="row row-bottom-padded-sm animate-box" data-animate-effect="fadeInLeft">
-
-
-								<div class="col-md-6">
-									<div class="about-desc">
-										<span class="heading-meta">About Me</span>
-										<h2 class="colorlib-heading">Who Am I?</h2>
-										<p><strong>Hi I'm Harsh Mehta</strong> a software developer and a data scientist specializing in machine learning, various Python libraries, and full-stack development using Java and React. I'm currently learning neural networks and working with LLM's to contribute to new ideas and projects.</p>
-										<p>With a background in computer science and a bachelor's degree in the same, added with my passion for data science and ML I'm driven to solve real-world problems. Check out my projects and stats on various online platforms 👉</p>
-									</div>
-								</div>
-								<div class="col-md-6">
-									<div class="col-md-6 animate-box" data-animate-effect="fadeInLeft">
-										<a href="https://www.hackerrank.com/profile/harsh_work8421" target="_blank">
-											<div class="services color-5">
-											<span class="icon2"><img src="https://upload.wikimedia.org/wikipedia/commons/4/40/HackerRank_Icon-1000px.png" height="35"></span>
-											<h3>HackerRank</h3></div></a>
-										</div>
-									
-									<div class="col-md-6 animate-box" data-animate-effect="fadeInRight">
-										<a href="https://leetcode.com/u/aka-Harsh/" target="_blank">
-											<div class="services color-2">
-											<span class="icon2"><img src="https://raw.githubusercontent.com/jdneo/vscode-leetcode/master/resources/LeetCode.png" height="35"></i></span>
-											<h3>LeetCode</h3></div></a>
-										</div>
-									</div>
-									
-									<div class="col-md-6">
-										<div class="col-md-6 animate-box" data-animate-effect="fadeInTop">
-										<a href="https://github.com/aka-Harsh" target="_blank">
-											<div class="services color-6">
-											<span class="icon2"><img src="https://upload.wikimedia.org/wikipedia/commons/9/91/Octicons-mark-github.svg" height="35"></i></span>
-											<h3>GitHub</h3></div></a>
-										</div>
-										
-										<div class="col-md-6 animate-box" data-animate-effect="fadeInBottom">
-											<!-- <a href="six.html"> Link to compititions -->
-											<a href="https://www.kaggle.com/harshme3hta" target="_blank">
-												<div class="services color-1">
-												<span class="icon2"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZtXL5iMUpyo9rv-wJGjZiR62QPubHeI6-wA&s" height="35"></i></span>
-												<h3>Kaggle</h3></div></a>
-											</div>
-										</div>			
-							
-								<div class="col-md-12">
-							
-								<div class="col-md-6 animate-box" data-animate-effect="fadeInLeft">
-									<div class="progress-wrap">
-										<h3>Machine Learning</h3>
-										<div class="progress">
-											 <div class="progress-bar color-1" role="progressbar" aria-valuenow="85"
-											  aria-valuemin="0" aria-valuemax="100" style="width:85%">
-											<span>85%</span>
-											  </div>
-										</div>
-									</div>
-								</div>
-								<div class="col-md-6 animate-box" data-animate-effect="fadeInRight">
-									<div class="progress-wrap">
-										<h3>MySQL</h3>
-										<div class="progress">
-											 <div class="progress-bar color-2" role="progressbar" aria-valuenow="80"
-											  aria-valuemin="0" aria-valuemax="100" style="width:80%">
-											<span>80%</span>
-											  </div>
-										</div>
-									</div>
-								</div>
-								<div class="col-md-6 animate-box" data-animate-effect="fadeInLeft">
-									<div class="progress-wrap">
-										<h3>Python | Java</h3>
-										<div class="progress">
-											 <div class="progress-bar color-3" role="progressbar" aria-valuenow="75"
-											  aria-valuemin="0" aria-valuemax="100" style="width:75%">
-											<span>75%</span>
-											  </div>
-										</div>
-									</div>
-								</div>
-								<div class="col-md-6 animate-box" data-animate-effect="fadeInRight">
-									<div class="progress-wrap">
-										<h3>HTML | CSS | JavaScript</h3>
-										<div class="progress">
-											 <div class="progress-bar color-4" role="progressbar" aria-valuenow="70"
-											  aria-valuemin="0" aria-valuemax="100" style="width:70%">
-											<span>70%</span>
-											  </div>
-										</div>
-									</div>
-								</div>
-								<div class="col-md-6 animate-box" data-animate-effect="fadeInLeft">
-									<div class="progress-wrap">
-										<h3>Flask | Streamlit</h3>
-										<div class="progress">
-											 <div class="progress-bar color-5" role="progressbar" aria-valuenow="70"
-											  aria-valuemin="0" aria-valuemax="100" style="width:70%">
-											<span>70%</span>
-											  </div>
-										</div>
-									</div>
-								</div>
-								<div class="col-md-6 animate-box" data-animate-effect="fadeInRight">
-									<div class="progress-wrap">
-										<h3>TensorFlow | OpenCV</h3>
-										<div class="progress">
-											 <div class="progress-bar color-6" role="progressbar" aria-valuenow="55"
-											  aria-valuemin="0" aria-valuemax="100" style="width:55%">
-											<span>55%</span>
-											  </div>
-										</div>
-									</div>
-								</div>
-							</div>
-
-
-
-						</div>
-					</div>
-				</div>
-			</section>
-
-
-			
-			<section id="services" class="colorlib-services" data-section="services">
-				<div class="colorlib-narrow-content">
-					<div class="row">
-						<div class="col-md-6 col-md-offset-3 col-md-pull-3 animate-box" data-animate-effect="fadeInLeft">
-							<span class="heading-meta">Certifications</span>
-							<h2 class="colorlib-heading">Here are some of my expertise</h2>
-						</div>
-					</div>
-					<div class="row row-pt-md">
-						<div class="col-md-6 text-center animate-box">
-							<div class="services color-1">
-								<span class="icon">
-									<i class="icon-bulb"></i>
-								</span>
-								<div class="desc">
-									<h3>Machine Learning</h3>
-									<p>Learned to apply machine learning concepts through various job simulations and certifications</p>
-									<br>
-									<a href="one.html"><p>View Certificates</p></a>
-								</div>
-							</div>
-						</div>
-						<div class="col-md-6 text-center animate-box">
-							<div class="services color-2">
-								<span class="icon">
-									<i class="icon-data"></i>
-								</span>
-								<div class="desc">
-									<h3>Data Science & Analytics</h3>
-									<p>Learned to apply data science concepts through various job simulations and certifications</p>
-									<br>
-									<a href="two.html"><p>View Certificates</p></a>
-								</div>
-							</div>
-						</div>
-						
-						<div class="col-md-6 text-center animate-box">
-							<div class="services color-4">
-								<span class="icon">
-									<i class="icon-layers2"></i>
-								</span>
-								<div class="desc">
-									<h3>Database Management</h3>
-									<p>Completed certifications and learned to apply database management concepts through various tools</p>
-									<br>
-									<a href="three.html"><p>View Certificates</p></a>
-								</div>
-							</div>
-						</div>
-						<div class="col-md-6 text-center animate-box">
-							<div class="services color-5">
-								<span class="icon">
-									<i class="icon-phone3"></i>
-								</span>
-								<div class="desc">
-									<h3>Software Development</h3>
-									<p>Developed a range of projects and explored diverse concepts through job simulations and certifications</p>
-									<br>
-									<a href="four.html"><p>View Certificates</p></a>
-								</div>
-							</div>
-						</div>
-					</div>
-				</div>
-			</section>
-
-			<section id="education" class="colorlib-education" data-section="education">
-							<div class="colorlib-narrow-content">
-								<div class="row">
-									<div class="col-md-6 col-md-offset-3 col-md-pull-3 animate-box" data-animate-effect="fadeInLeft">
-										<span class="heading-meta">Education</span>
-										<h2 class="colorlib-heading animate-box">Education</h2>
-									</div>
-								</div>
-								<div class="row">
-									<div class="col-md-12 animate-box" data-animate-effect="fadeInLeft">
-										<div class="fancy-collapse-panel">
-											<div class="panel-group" id="accordion" role="tablist" aria-multiselectable="true">
-			
-			
-												<div class="panel panel-default">
-													<div class="panel-heading" role="tab" id="headingOne">
-														<h4 class="panel-title">
-															<a data-toggle="collapse" data-parent="#accordion" href="#collapseOne" aria-expanded="true" aria-controls="collapseOne">Master of Science
-															</a>
-														</h4>
-													</div>
-													<div id="collapseOne" class="panel-collapse collapse in" role="tabpanel" aria-labelledby="headingOne">
-														 <div class="panel-body">
-															<li>Starting my Msc in Data Science at <strong>The University of Edinburgh</strong> in Sept 2025</li>
-															<!--<li>Achieved an overall<strong> CGPA of 8.7</strong></li>-->
-			
-														 </div>
-													</div>
-												</div>
-												
-												<div class="panel panel-default">
-													<div class="panel-heading" role="tab" id="headingTwo">
-														<h4 class="panel-title">
-															<a class="collapsed" data-toggle="collapse" data-parent="#accordion" href="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">Bachelor of Technology
-															</a>
-														</h4>
-													</div>
-													<div id="collapseTwo" class="panel-collapse collapse" role="tabpanel" aria-labelledby="headingTwo">
-														<div class="panel-body">
-															
-															
-															<li>Pursued B.Tech in Computer Science and Engineering (Specialization in Cyber Security) at <strong>Presidency University, Bangalore</strong></li>
-															<li>Achieved an overall<strong> CGPA of 8.7</strong></li>
-															
-														</div>
-													</div>
-												</div>
-												<div class="panel panel-default">
-													<div class="panel-heading" role="tab" id="headingThree">
-														<h4 class="panel-title">
-															<a class="collapsed" data-toggle="collapse" data-parent="#accordion" href="#collapseThree" aria-expanded="false" aria-controls="collapseThree">Higher Secondary Education
-															</a>
-														</h4>
-													</div>
-													<div id="collapseThree" class="panel-collapse collapse" role="tabpanel" aria-labelledby="headingThree">
-														<div class="panel-body">
-															<li>Completed class 12th at <strong>Sri Chaitanya PU Vidyaranyapura, Bangalore</strong></li>
-															<li>Achieved an overall<strong> Graduated with First Class </strong></li>
-														</div>
-													</div>
-												</div>
-
-												<div class="panel panel-default">
-													<div class="panel-heading" role="tab" id="headingFour">
-														<h4 class="panel-title">
-															<a class="collapsed" data-toggle="collapse" data-parent="#accordion" href="#collapseFour" aria-expanded="false" aria-controls="collapseThree">Secondary Education
-															</a>
-														</h4>
-													</div>
-													<div id="collapseFour" class="panel-collapse collapse" role="tabpanel" aria-labelledby="headingFour">
-														<div class="panel-body">
-															<li>Completed class 10th at <strong>K.V. No. 1 Jalahalli West, Bangalore</strong></li>
-															<li>Achieved an overall<strong> CGPA of 8.8</strong></li>
-														</div>
-													</div>
-												</div>
-			
-												
-											</div>
-										</div>
-									</div>
-								</div>
-							</div>
-						</section>
-
-						<section id="experience" class="colorlib-experience" data-section="experience">
-				<div class="colorlib-narrow-content">
-					<div class="row">
-						<div class="col-md-6 col-md-offset-3 col-md-pull-3 animate-box" data-animate-effect="fadeInLeft">
-							<span class="heading-meta">Experience</span>
-							<h2 class="colorlib-heading animate-box">Research and Work Experience</h2>
-						</div>
-					</div>
-					<div class="row">
-						<div class="col-md-12">
-				         <div class="timeline-centered">
-					         <article class="timeline-entry animate-box" data-animate-effect="fadeInLeft">
-					            <div class="timeline-entry-inner">
-
-					               <div class="timeline-icon color-1">
-					                  <i class="icon-briefcase3"></i>
-					               </div>
-
-					               <div class="timeline-label">
-					                  <h2>Software Developement Enginner 1 at UST Global<span>  July 2024- Currently Ongoing</span></h2>
-					                  <p>
-										I work as a full-stack developer contributing to enterprise-level web applications. 
-										My tech stack primarily includes <strong>Java, Spring Boot</strong> for backend development, and 
-										<strong>React with Redux</strong> for the frontend. I also work with <strong>MySQL</strong> for database 
-										management and implement <strong>JWT-based authentication</strong> for secure API interactions.
-									  </p>
-									  <ul>
-										<li><strong>Backend:</strong> Developed scalable REST APIs using Java and Spring Boot, integrated JWT for secure authentication, and managed data operations with MySQL.</li>
-										<li><strong>Frontend:</strong> Built interactive user interfaces using React and Redux, while also leading UI/UX enhancements for a better customer experience.</li>
-										<li><strong>Testing & Optimization:</strong> Performed backend API testing, and implemented performance improvements and feature enhancements based on client requirements.</li></ul>
-					               </div>
-					            </div>
-					         </article>
-
-
-					         <article class="timeline-entry animate-box" data-animate-effect="fadeInRight">
-					            <div class="timeline-entry-inner">
-					               <div class="timeline-icon color-2">
-					                  <i class="icon-pen2"></i>
-					               </div>
-					               <div class="timeline-label">
-					               	<h2><a href="#" target="_blank" >Deepfake Image Detection Leveraging FPN and ResNet50 Neural Networks</a> <span> Sept 2024 - Nov 2024 </span></h2>
-					                  <p>Developed a deepfake images detector using FPN and ResNet50 neural network architecture and achieved a detection accuracy of more than 90% across various metrics and unseen data. The paper is currently under review by diffrent publications and conferences and will be updated accordingly in the future. 
-									  <li><strong>View the preprint of the paper</strong><a href="https://doi.org/10.5281/zenodo.13986004" target="_blank"> here</a><strong>.</strong></li>
-									  <li><strong>View the project</strong><a href="https://github.com/aka-Harsh/DeepFake-Detection" target="_blank"> here</a><strong>.</strong></li>
-								  	
-									  <!-- <li><strong>The paper is under review by</strong> <strong> and </strong><a href="http://www.itaic.org/" target="_blank">IEEE ITAIC 2025</a><strong> conference proceedings.</strong></li> -->
-									
-									</div>
-					            </div>
-					         </article>
-
-					         <article class="timeline-entry animate-box" data-animate-effect="fadeInLeft">
-					            <div class="timeline-entry-inner">
-					               <div class="timeline-icon color-3">
-					                  <i class="icon-pen2"></i>
-					               </div>
-					               <div class="timeline-label">
-					               	<h2><a href="https://www.irjet.net/archives/V11/i10/IRJET-V11I1052.pdf" target="_blank">Analysis of Different Machine Learning Models for Credit Card Fraud Detection</a> <span> Aug 2024- Oct 2024</span></h2>
-					                  <p>Completed a performance analysis of various machine learning models like Regression model, Clustering Model, Decision Tree Model, and Convolutional Neural network model.</p>
-									  <li><strong>View the paper</strong><a href="https://www.irjet.net/archives/V11/i10/IRJET-V11I1052.pdf" target="_blank"> here</a><strong>.</strong></li>
-									  <li><strong>View the project</strong><a href="https://github.com/aka-Harsh/Credit-Card-Fraud-Detection" target="_blank"> here</a><strong>.</strong></li>
-									</div>
-					            </div>
-					         </article>
-
-					         <article class="timeline-entry animate-box" data-animate-effect="fadeInRight">
-					            <div class="timeline-entry-inner">
-					               <div class="timeline-icon color-4">
-					                  <i class="icon-pen2"></i>
-					               </div>
-					               <div class="timeline-label">
-					               	<h2><a href="https://ijrpr.com/uploads/V5ISSUE1/IJRPR21752.pdf" target="_blank">mydeed- A blockchain based storage solution for official documents</a> <span>Oct 2023-Jan 2024</span></h2>
-					                  <p>As a team of three we created a blockchain based storage solution on Ethereum blockchain where users can add, display, share and revoke access to their documents with other users.</p>
-									  <li><strong>View the paper</strong><a href="https://ijrpr.com/uploads/V5ISSUE1/IJRPR21752.pdf" target="_blank"> here</a><strong>.</strong></li>
-									  <li><strong>View the project</strong><a href="https://github.com/myDeed/myDeed" target="_blank"> here</a><strong>.</strong></li>
-					               </div>
-					            </div>
-					         </article>
-
-					         
-
-					         <article class="timeline-entry begin animate-box" data-animate-effect="fadeInBottom">
-					            <div class="timeline-entry-inner">
-					               <div class="timeline-icon color-none">
-					               </div>
-					            </div>
-					         </article>
-					      </div>
-					   </div>
-				   </div>
-				</div>
-			</section>
-
-			<section id="work" class="colorlib-work" data-section="work">
-				<div class="colorlib-narrow-content">
-					<div class="row">
-						<div class="col-md-6 col-md-offset-3 col-md-pull-3 animate-box" data-animate-effect="fadeInLeft">
-							<span class="heading-meta">My Projects</span>
-							<h2 class="colorlib-heading animate-box">Recent Projects</h2>
-						</div>
-					</div>
-					
-					<div class="row">
-						<div class="col-md-4 animate-box" data-animate-effect="fadeInLeft">
-							<div class="project" style="background-image: url(images/sentiment-analysis.jpg);">
-								<div class="desc">
-									<div class="con">
-										<h3><a href="https://github.com/aka-Harsh/Sentiment-Analysis" target="_blank">Sentiment Analysis</a></h3>
-										<span>Predicts user sentiments by taking feedbacks</span>
-										<p class="icon">
-											
-											<span><a href="https://github.com/aka-Harsh/Sentiment-Analysis" target="_blank"><i class="icon-eye"></i> View this Project</a></span>
-											
-										</p>
-									</div>
-								</div>
-							</div>
-						</div>
-						<div class="col-md-4 animate-box" data-animate-effect="fadeInRight">
-							<div class="project" style="background-image: url(images/movie-recommender.jpg);">
-								<div class="desc">
-									<div class="con">
-										<!-- Continuing from where we left off -->
-										<h3><a href="https://github.com/aka-Harsh/Movie-Recommender-System" target="_blank">Movie Recommendation System</a></h3>
-										<span>Recommend movies based on user choices and reviews</span>
-										<p class="icon">
-											
-											<span><a href="https://github.com/aka-Harsh/Movie-Recommender-System" target="_blank"><i class="icon-eye"></i> View this Project</a></span>
-											
-										</p>
-									</div>
-								</div>
-							</div>
-						</div>
-						<div class="col-md-4 animate-box" data-animate-effect="fadeInTop">
-							<div class="project" style="background-image: url(images/House-predictor.jpg);">
-								<div class="desc">
-									<div class="con">
-										<h3><a href="https://github.com/aka-Harsh/House-Rent-Predictor" target="_blank">House Rent Predictor</a></h3>
-										<span>Predicts house rent for Indian metro cities</span>
-										<p class="icon">
-											
-											<span><a href="https://github.com/aka-Harsh/House-Rent-Predictor" target="_blank"><i class="icon-eye"></i> View this Project</a></span>
-											
-										</p>
-									</div>
-								</div>
-							</div>
-						</div>
-						<div class="col-md-4 animate-box" data-animate-effect="fadeInBottom">
-							<div class="project" style="background-image: url(images/vehicle-plate.png);">
-								<div class="desc">
-									<div class="con">
-										<h3><a href="https://github.com/aka-Harsh/Vehicle-Plate-Detector" target="_blank">Vehicle Plate Detector</a></h3>
-										<span>Detect vehicle number plates using python</span>
-										<p class="icon">
-											
-											<span><a href="https://github.com/aka-Harsh/Vehicle-Plate-Detector" target="_blank"><i class="icon-eye"></i> View this Project</a></span>
-											
-										</p>
-									</div>
-								</div>
-							</div>
-						</div>
-						<div class="col-md-4 animate-box" data-animate-effect="fadeInLeft">
-							<div class="project" style="background-image: url(images/sign-language.jpg);">
-								<div class="desc">
-									<div class="con">
-										<h3><a href="https://github.com/aka-Harsh/Sign-Language-Detection" target="_blank">Sign Language Detector</a></h3>
-										<span>Identifies sign language symbols and converts them to words</span>
-										<p class="icon">
-											<span><a href="https://github.com/aka-Harsh/Sign-Language-Detection" target="_blank"><i class="icon-eye"></i> View this Project</a></span>
-										</p>
-									</div>
-								</div>
-							</div>
-						</div>
-						<div class="col-md-4 animate-box" data-animate-effect="fadeInRight">
-							<div class="project" style="background-image: url(images/face-recognition.jpg);">
-								<div class="desc">
-									<div class="con">
-										<h3><a href="https://github.com/aka-Harsh/Facial-Recognition-Attendance" target="_blank">Facial Recognition Attendance System</a></h3>
-										<span>Maintains daily attendance by utilizing facial recognition</span>
-										<p class="icon">
-											<span><a href="https://github.com/aka-Harsh/Facial-Recognition-Attendance" target="_blank"><i class="icon-eye"></i> View this Project</a></span>
-										</p>
-									</div>
-								</div>
-							</div>
-						</div>
-					</div>
-					<div class="row">
-						<div class="col-md-12 animate-box">
-							<p><a href="https://github.com/aka-Harsh?tab=repositories" class="btn btn-primary btn-lg btn-load-more" target="_blank">View More</a></p>
-						</div>
-					</div>
-				</div>
-			</section>
-
-
-
-			<section id="blog" class="colorlib-blog" data-section="blog">
-				<div class="colorlib-narrow-content">
-					<div class="row">
-						<div class="col-md-6 col-md-offset-3 col-md-pull-3 animate-box" data-animate-effect="fadeInLeft">
-							<span class="heading-meta">Community Work</span>
-							<h2 class="colorlib-heading">Giving Back to society</h2>
-						</div>
-					</div>
-
-					<style>
-						/* Add hover effect for the images */
-						.blog-entry img {
-						  transition: transform 0.3s ease;
-						}
-						
-						.blog-entry img:hover {
-						  transform: scale(1.1); /* Scale the image slightly on hover */
-						}
-						</style>
-						
-						<div class="row">
-						  <div class="col-md-4 col-sm-6 animate-box" data-animate-effect="fadeInLeft">
-							<div class="blog-entry">
-								<img src="images/Teaching.jpeg" class="img-responsive" alt="HTML5 Bootstrap Template by colorlib.com">
-							  <div class="desc"><br>
-								<span><small>July 20, 2023</small> | <small>Jeevan Jyoti Kala Kendra</small> | <small>Muzaffarpur, (Bihar) India </small></span>
-								<h3>Teaching and Volunteering</h3>
-								<p>I volunteered with Jeevan Jyoti Kala Kendra, contributing to a range of social initiatives, including teaching and community cleaning efforts.</p>
-							  </div>
-							</div>
-						  </div>
-						  
-						  <div class="col-md-4 col-sm-6 animate-box" data-animate-effect="fadeInRight">
-							<div class="blog-entry">
-								<img src="images/Animal_shelter.png" class="img-responsive" alt="HTML5 Bootstrap Template by colorlib.com">
-							  <div class="desc"><br>
-								<span><small>September 5, 2023</small> | <small>Charlie's Animal Rescue Centre (CARE)</small> | <small>Bangalore, India</small></span>
-								<h3>Donation for Animal Shelter Home</h3>
-								<p>We took the initiative to support an animal shelter by donating food, money, and offering care to ensure the well-being of the animals.</p>
-							  </div>
-							</div>
-						  </div>
-						  
-						  <div class="col-md-4 col-sm-6 animate-box" data-animate-effect="fadeInLeft">
-							<div class="blog-entry">
-								<img src="images/Blood_donation.png" class="img-responsive" alt="HTML5 Bootstrap Template by colorlib.com">
-							  <div class="desc"><br>
-								<span><small>April 7, 2022</small> | <small>National Institute of Mental Health & Neuro Science</small> | <small>Bangalore, India</small></span>
-								<h3>Volunteering for Blood Donation</h3>
-								<p>I took the initiative to donate blood at a transfusion center, with the goal of helping someone in need within society.</p>
-							  </div>
-							</div>
-						  </div>
-						</div>
-
-						<div class="row">
-						<div class="col-md-12 animate-box">
-							<p><a href="six.html" class="btn btn-primary btn-lg btn-load-more" target="_blank">View Certificates & More</a></p>
-						</div>
-					</div>
-					
-				</div>
-			</section>
-
-
-			<section id="contact" class="colorlib-contact" data-section="contact">
-				<div class="colorlib-narrow-content">
-					<div class="row">
-						<div class="col-md-6 col-md-offset-3 col-md-pull-3 animate-box" data-animate-effect="fadeInLeft">
-							<span class="heading-meta">Get in Touch</span>
-							<h2 class="colorlib-heading">Contacts</h2>
-						</div>
-					</div>
-					<div class="row">
-						<div class="col-md-5">
-							<div class="colorlib-feature colorlib-feature-sm animate-box" data-animate-effect="fadeInLeft">
-								<div class="colorlib-icon">
-									<i class="icon-globe-outline"></i>
-								</div>
-								<div class="colorlib-text">
-									<p>harsh.work8421@gmail.com</p>
-								</div>
-							</div>
-			
-							<div class="colorlib-feature colorlib-feature-sm animate-box" data-animate-effect="fadeInLeft">
-								<div class="colorlib-icon">
-									<i class="icon-map"></i>
-								</div>
-								<div class="colorlib-text">
-									<p>Veersandra, Bangalore</p>
-								</div>
-							</div>
-			
-							<div class="colorlib-feature colorlib-feature-sm animate-box" data-animate-effect="fadeInLeft">
-								<div class="colorlib-icon">
-									<i class="icon-phone"></i>
-								</div>
-								<div class="colorlib-text">
-									<p>+91 86183 00483</p>
-								</div>
-							</div>
-						</div>
-			
-						<div class="col-md-7 col-md-push-1">
-							<div class="row">
-								<div class="col-md-10 col-md-offset-1 col-md-pull-1 animate-box" data-animate-effect="fadeInRight">
-									<form onsubmit="sendMail(event)">
-										<div class="form-group">
-											<input type="text" class="form-control" id="name" placeholder="Name" required>
-										</div>
-										<div class="form-group">
-											<input type="email" class="form-control" id="email" placeholder="Email" required>
-										</div>
-										<div class="form-group">
-											<input type="text" class="form-control" id="subject" placeholder="Subject" required>
-										</div>
-										<div class="form-group">
-											<textarea name="" id="message" cols="30" rows="7" class="form-control" placeholder="Message" required></textarea>
-										</div>
-										<div class="form-group">
-											<input type="submit" class="btn btn-primary btn-send-message" value="Send Message">
-										</div>
-										**Please contact me using the provided email if the contact form doesn't respond.
-									</form>
-								</div>
-							</div>
-						</div>
-					</div>
-				</div>
-			</section>
-			
-			<script>
-			function sendMail(event) {
-				event.preventDefault(); // Prevent default form submission
-				let params = {
-					name: document.getElementById("name").value,
-					email: document.getElementById("email").value,
-					subject: document.getElementById("subject").value,
-					message: document.getElementById("message").value,
-				};
-			
-				emailjs.send("service_17l29om", "template_6wc3ick", params)
-					.then((response) => {
-						alert("Email Sent! I will reach back to you as soon as possible.");
-						document.getElementById("name").value = ''; // Clear the form
-						document.getElementById("email").value = '';
-						document.getElementById("subject").value = '';
-						document.getElementById("message").value = '';
-					})
-					.catch((error) => {
-						alert("Oops! Something went wrong. Please try again later.");
-						console.error("Error sending email:", error);
-					});
-			}
-			</script>
-			
-					</div>
-				</div>
-			
-
-
-		</div><!-- end:colorlib-main -->
-	<!-- end:container-wrap -->
-	</div><!-- end:colorlib-page -->
-
-	<!-- jQuery -->
-	<script src="js/jquery.min.js"></script>
-	<!-- jQuery Easing -->
-	<script src="js/jquery.easing.1.3.js"></script>
-	<!-- Bootstrap -->
-	<script src="js/bootstrap.min.js"></script>
-	<!-- Waypoints -->
-	<script src="js/jquery.waypoints.min.js"></script>
-	<!-- Flexslider -->
-	<script src="js/jquery.flexslider-min.js"></script>
-	<!-- Owl carousel -->
-	<script src="js/owl.carousel.min.js"></script>
-	<!-- Counters -->
-	<script src="js/jquery.countTo.js"></script>
-	
-	
-	<!-- MAIN JS -->
-	<script src="js/main.js"></script>
-
-	</body>
+<!-- three.js r128 and its GLTFLoader, served from public/vendor (no CDN) -->
+<script src="./vendor/three.min.js"></script>
+<script src="./vendor/GLTFLoader.js"></script>
+<script type="module" src="./src/main.js"></script>
+</body>
 </html>

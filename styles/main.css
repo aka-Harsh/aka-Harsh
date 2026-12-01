@@ -1,0 +1,13 @@
+/* Imported in cascade order. reduced-motion.css must stay last. */
+@import './tokens.css';
+@import './base.css';
+@import './about.css';
+@import './education.css';
+@import './work.css';
+@import './skills.css';
+@import './projects.css';
+@import './achievements.css';
+@import './contact.css';
+@import './cover.css';
+@import './chatbot.css';
+@import './reduced-motion.css';

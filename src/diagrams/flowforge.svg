@@ -1,0 +1,22 @@
+<svg class="mv" viewBox="0 0 340 130" role="img" aria-label="The canvas sends pipelines to a Spring Boot backend; RabbitMQ dispatches tasks and Kafka carries data to workers; Redis streams status back to the canvas.">
+  <path class="mv-flow" data-s="0" d="M60,64 L78,64"/>
+  <path class="mv-flow" data-s="1" d="M146,64 C156,64 156,21 166,21"/>
+  <path class="mv-flow" data-s="1" d="M146,64 L166,65"/>
+  <path class="mv-flow" data-s="2" d="M236,21 C248,21 248,64 258,64"/>
+  <path class="mv-flow" data-s="2" d="M236,65 L258,64"/>
+  <path class="mv-flow" data-s="3" d="M297,82 C297,109 262,109 236,109"/>
+  <path class="mv-flow dash" data-s="4" d="M166,109 C100,128 32,122 32,82"/>
+  <rect class="mv-box" x="4" y="46" width="56" height="36" rx="5"/>
+  <rect class="mv-solid" x="78" y="46" width="68" height="36" rx="5"/>
+  <rect class="mv-box" x="166" y="8" width="70" height="26" rx="4"/>
+  <rect class="mv-box" x="166" y="52" width="70" height="26" rx="4"/>
+  <rect class="mv-box" x="166" y="96" width="70" height="26" rx="4"/>
+  <rect class="mv-solid" x="258" y="46" width="78" height="36" rx="5"/>
+  <text class="mv-txt ink" x="32" y="68" text-anchor="middle">Canvas</text>
+  <text class="mv-txt ink" x="112" y="68" text-anchor="middle">Spring Boot</text>
+  <text class="mv-txt ink" x="201" y="25" text-anchor="middle">RabbitMQ</text>
+  <text class="mv-txt ink" x="201" y="69" text-anchor="middle">Kafka</text>
+  <text class="mv-txt ink" x="201" y="113" text-anchor="middle">Redis</text>
+  <text class="mv-txt ink" x="297" y="68" text-anchor="middle">Workers</text>
+  <text class="mv-txt" x="297" y="98" text-anchor="middle">+ Flink</text>
+</svg>

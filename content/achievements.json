@@ -1,0 +1,67 @@
+{
+  "runs": [
+    {
+      "id": "vision-hackathon", "kind": "hack", "title": "Vision hackathon",
+      "state": "finished", "label": "Finished", "result": "rank <b>1</b>", "progress": 100, "best": true,
+      "metric": ["1st", "place"],
+      "details": [["event", "Vision, Presidency University, Bangalore"], ["date", "17 March 2023"], ["built", "A smart, automated room switch that saves electricity."]],
+      "link": null,
+      "note": "Photo and certificate",
+      "images": [
+        { "src": "images/achievements/vision-1.jpg", "thumb": "images/achievements/vision-1-thumb.jpg", "caption": "Presenting at Vision, Presidency University" },
+        { "src": "images/achievements/vision-certificate.jpg", "thumb": "images/achievements/vision-certificate-thumb.jpg", "caption": "Certificate of achievement: 1st place at Vision" }
+      ]
+    },
+    {
+      "id": "hacktheburgh", "kind": "hack", "title": "HackTheBurgh",
+      "state": "finished", "label": "Finished", "result": "rank <b>3</b>", "progress": 100,
+      "metric": ["3rd", "place"],
+      "details": [["event", "HackTheBurgh, Edinburgh"], ["date", "1 November 2025"], ["built", "A crypto arbitrage system and trading bot for G-Research."]],
+      "link": null,
+      "images": [
+        { "src": "images/achievements/hacktheburgh-1.jpg", "thumb": "images/achievements/hacktheburgh-1-thumb.jpg", "caption": "Demos at HackTheBurgh, Edinburgh" },
+        { "src": "images/achievements/hacktheburgh-2.jpg", "thumb": "images/achievements/hacktheburgh-2-thumb.jpg", "caption": "The team at HackTheBurgh" },
+        { "src": "images/achievements/hacktheburgh-3.jpg", "thumb": "images/achievements/hacktheburgh-3-thumb.jpg", "caption": "Participant badge" }
+      ]
+    },
+    {
+      "id": "mydeed", "kind": "paper", "title": "MyDeed – A Blockchain Based Storage Solution for Official Documents",
+      "state": "deployed", "label": "Published", "result": "2/2", "progress": 100, "stage": 2,
+      "details": [["venue", "International Journal of Research Publication and Reviews, vol. 5, issue 1, January 2024"], ["finding", "Blockchain storage keeps vehicle documents tamper-proof and quicker to verify, reducing the risk of fraud and identity theft."]],
+      "link": { "label": "Read the paper", "href": "https://ijrpr.com/uploads/V5ISSUE1/IJRPR21752.pdf" },
+      "images": [
+        { "src": "images/achievements/mydeed-certificate.jpg", "thumb": "images/achievements/mydeed-certificate-thumb.jpg", "caption": "Certificate of acceptance and publication, IJRPR" }
+      ]
+    },
+    {
+      "id": "fraud-detection", "kind": "paper", "title": "Analysis of Different Machine Learning Models for Credit Card Fraud Detection",
+      "state": "deployed", "label": "Published", "result": "2/2", "progress": 100, "stage": 2,
+      "details": [["venue", "International Research Journal of Engineering and Technology, vol. 11, issue 10, October 2024"], ["finding", "A CNN reached 0.98 accuracy and 0.99 AUC-ROC; logistic regression came close (0.88 accuracy, 0.91 AUC-ROC) at a fraction of the compute."]],
+      "link": { "label": "Read the paper", "href": "https://www.irjet.net/archives/V11/i10/IRJET-V11I1052.pdf" },
+      "images": [
+        { "src": "images/achievements/fraud-detection-certificate.jpg", "thumb": "images/achievements/fraud-detection-certificate-thumb.jpg", "caption": "Certificate of publication, IRJET" }
+      ]
+    },
+    {
+      "id": "deepfake-detection", "kind": "paper", "title": "Deepfake Image Detection Using ResNet50 and FPN Neural Networks",
+      "state": "validating", "label": "Preprint", "result": "1/2", "progress": 66, "stage": 1,
+      "details": [["server", "Zenodo, October 2024"], ["finding", "Combining ResNet50 with a Feature Pyramid Network caught 93.66% of deepfakes (recall), with a ROC-AUC of 0.9714."]],
+      "link": { "label": "Read the preprint", "href": "https://zenodo.org/records/13986004" },
+      "images": []
+    },
+    {
+      "id": "hiring-classifiers", "kind": "paper", "title": "Diagnosing and Defending Representational Entanglement in Hiring Classifiers",
+      "state": "training", "label": "Submitted", "result": "0/2", "progress": 33, "stage": 0, "live": true,
+      "details": [["finding", "Removing the direction that LLM rewrites exploit cut attack success by up to 7.8× (typically about 2×), with no loss in clean accuracy."]],
+      "link": { "label": "Coming soon", "href": null },
+      "images": []
+    }
+  ],
+  "placeholders": {
+    "date": "[date]",
+    "built": "[What you built and the problem it solved]",
+    "venue": "[journal, year]",
+    "server": "[preprint server, year]",
+    "finding": "[One line on the finding]"
+  }
+}

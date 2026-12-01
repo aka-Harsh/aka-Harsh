@@ -1,0 +1,65 @@
+[
+  {
+    "category": "Machine learning",
+    "name": "Machine Learning Specialization",
+    "issuer": "DeepLearning.AI and Stanford Online, October 2024",
+    "skills": [
+      "Python",
+      "pandas and NumPy",
+      "scikit-learn and XGBoost"
+    ],
+    "verify": "https://www.coursera.org/account/accomplishments/specialization/5H5AUGSAXJLH",
+    "images": []
+  },
+  {
+    "category": "Data science and analytics",
+    "name": "Google Advanced Data Analytics",
+    "issuer": "Google, July 2025",
+    "skills": [
+      "Statistical testing",
+      "Statistical analysis",
+      "scikit-learn and XGBoost",
+      "Forecasting"
+    ],
+    "verify": "https://www.coursera.org/account/accomplishments/professional-cert/certificate/PIKZRM8CXC1A",
+    "images": []
+  },
+  {
+    "category": "AI and ML engineering",
+    "name": "Microsoft AI & ML Engineering",
+    "issuer": "Microsoft, June 2025",
+    "skills": [
+      "Python",
+      "scikit-learn and XGBoost",
+      "Reinforcement learning",
+      "Agentic systems",
+      "Model optimisation"
+    ],
+    "verify": "https://www.coursera.org/account/accomplishments/professional-cert/certificate/GMUE2AJ3YHCW",
+    "images": []
+  },
+  {
+    "category": "AI infrastructure",
+    "name": "AI Infrastructure and Operations Fundamentals",
+    "issuer": "NVIDIA, June 2025",
+    "skills": [
+      "CUDA",
+      "Inference optimisation",
+      "Network infrastructure",
+      "GenAI"
+    ],
+    "verify": "https://www.coursera.org/account/accomplishments/verify/3VPA1JG3KF1J",
+    "images": []
+  },
+  {
+    "category": "Database management",
+    "name": "SQL (Advanced)",
+    "issuer": "HackerRank, September 2024",
+    "skills": [
+      "SQL",
+      "DBMS"
+    ],
+    "verify": "https://www.hackerrank.com/certificates/3648c9312a2c",
+    "images": []
+  }
+]

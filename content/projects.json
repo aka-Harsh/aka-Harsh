@@ -1,0 +1,59 @@
+{
+  "reportLabel": "Report",
+  "items": [
+    {
+      "diagram": "flowforge",
+      "title": "FlowForge: visual ETL pipeline builder",
+      "description": "A drag-and-drop ETL builder. RabbitMQ dispatches tasks to workers, Kafka carries data between nodes, and Redis with WebSockets streams each node’s status back to the canvas live.",
+      "metric": "Generates pipelines from plain English with a local LLM",
+      "tags": "React, Spring Boot, RabbitMQ, Kafka, Flink, Redis, DynamoDB",
+      "report": "https://github.com/aka-Harsh/ETL-Pipeline/blob/main/cw3_explanation.pdf",
+      "code": "https://github.com/aka-Harsh/ETL-Pipeline"
+    },
+    {
+      "diagram": "sparse-algebra",
+      "title": "Distributed sparse linear algebra engine",
+      "description": "A distributed engine on Apache Spark for sparse matrix and tensor operations, using CSR and CSF formats, broadcast variables, co-partitioning and algebraic optimisations.",
+      "metric": "31× single-operation speedup, 94% cache hit rate",
+      "tags": "Scala, Apache Spark, distributed systems",
+      "report": "https://github.com/aka-Harsh/PDSS/blob/main/report.pdf",
+      "code": "https://github.com/aka-Harsh/PDSS"
+    },
+    {
+      "diagram": "retail-platform",
+      "title": "Retail store order and analysis platform",
+      "description": "A full-stack platform, inspired by quick-commerce apps, that connects retailers and customers through discounts on near-expiry products, with orders recorded for analysis.",
+      "metric": "Turns near-expiry stock into savings instead of waste",
+      "tags": "Java, Spring Boot, React, Tailwind",
+      "report": null,
+      "code": "https://github.com/aka-Harsh/Retail-Store-Data-Analysis"
+    },
+    {
+      "diagram": "poly-detox",
+      "title": "Poly-Detox: multilingual text detoxification",
+      "description": "LoRA fine-tuning of mT5 to rewrite toxic text as non-toxic across English, Spanish and Hindi, scored on style transfer, meaning and fluency.",
+      "metric": "Trains about 1.4% of the model’s parameters",
+      "tags": "mT5, LoRA, Hugging Face, transfer learning",
+      "report": "reports/poly-detox.pdf",
+      "code": "https://github.com/Emaad2405/poly-detox-multilingual"
+    },
+    {
+      "diagram": "gpu-kernels",
+      "title": "GPU kernel optimisation for GLM-ASR inference",
+      "description": "Hand-written Triton kernels for speech-to-text decoding: bf16 weight caching, fused rotary embeddings, single-pass fused attention and an in-place KV cache.",
+      "metric": "1,493 ms to 350 ms decoding latency on an NVIDIA H200 (4.26×)",
+      "tags": "Triton, PyTorch, CUDA, profiling",
+      "report": "reports/gpu-kernel-optimisation.pdf",
+      "code": "https://github.com/Emaad2405/gpu-kernel-optimisation-glm-asr"
+    },
+    {
+      "diagram": "ml-extraction",
+      "title": "ML-powered data extraction and NLP pipeline",
+      "description": "Consolidates more than ten heterogeneous sources with multi-engine scraping, runs an NLP pipeline and local Ollama LLM analysis, and serves results on an analytics dashboard with exports to AWS.",
+      "metric": "89.7% classification accuracy, under 10 s average processing",
+      "tags": "Python, PyTorch, spaCy, NLTK, Ollama, AWS",
+      "report": null,
+      "code": "https://github.com/aka-Harsh/ML-Powered-Web-Scraper"
+    }
+  ]
+}

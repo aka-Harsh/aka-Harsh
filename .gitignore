@@ -1,0 +1,10 @@
+node_modules/
+dist/
+
+# Source material kept on this computer only (not published)
+info.txt
+Achievements/
+about-sec-pic.jpeg
+/*.pdf
+harsh-portfolio-prototype.html
+Claude.md
