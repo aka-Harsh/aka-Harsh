@@ -11,8 +11,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/harsh-m3hta/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:harsh.me3hta@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-  <!-- TODO: replace YOUR-WEBSITE-URL with your website link -->
-  <a href="YOUR-WEBSITE-URL"><img src="https://img.shields.io/badge/Website-24292F?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"></a>
+  <a href="https://aka-harsh.github.io/aka-Harsh/"><img src="https://img.shields.io/badge/Website-24292F?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"></a>
   <img src="https://img.shields.io/badge/Edinburgh,_UK-2F6F66?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Edinburgh, UK">
 </p>
 
